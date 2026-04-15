@@ -21,7 +21,7 @@ const Careers = () => {
 
     return (
         <>
-            <SEO title="Careers" description="Join TechNova Solutions - explore exciting career opportunities in technology." />
+            <SEO title="Careers" description="Join Infrol ITIT Solutions  Solutions - explore exciting career opportunities in technology." />
 
             {/* Hero */}
             <section className="relative pt-32 pb-20 bg-gradient-to-br from-primary-900 via-dark-900 to-dark-950">

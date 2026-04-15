@@ -9,7 +9,7 @@ const iconMap = { Globe, Smartphone, Palette, Cloud, Brain, TrendingUp, BookOpen
 const Home = () => {
     return (
         <>
-            <SEO title="Home" description="TechNova Solutions - Premier IT Services & Training Company" />
+            <SEO title="Home" description="Infrol ITIT Solutions  Solutions - Premier IT Services & Training Company" />
 
             {/* Hero Section */}
             <section className="relative min-h-screen flex items-center overflow-hidden bg-dark-950">

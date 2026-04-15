@@ -14,7 +14,7 @@ const About = () => {
 
     return (
         <>
-            <SEO title="About Us" description="Learn about TechNova Solutions - our mission, vision, team, and achievements." />
+            <SEO title="About Us" description="Learn about Infrol ITIT Solutions  Solutions - our mission, vision, team, and achievements." />
 
             {/* Hero */}
             <section className="relative pt-32 pb-20 bg-gradient-to-br from-primary-900 via-dark-900 to-dark-950">

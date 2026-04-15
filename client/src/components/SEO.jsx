@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ title, description, keywords }) => {
-    const siteName = 'TechNova Solutions';
+    const siteName = 'Infrol ITIT Solutions  Solutions';
     const fullTitle = title ? `${title} | ${siteName}` : siteName;
     const defaultDescription = 'Premier IT Services & Training Company - Web Development, Mobile Apps, Cloud Solutions, AI/ML, and Professional IT Training.';
 

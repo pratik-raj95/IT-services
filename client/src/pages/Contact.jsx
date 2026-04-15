@@ -36,7 +36,7 @@ const Contact = () => {
 
     return (
         <>
-            <SEO title="Contact Us" description="Get in touch with TechNova Solutions. We'd love to hear about your project." />
+            <SEO title="Contact Us" description="Get in touch with Infrol ITIT Solutions  Solutions. We'd love to hear about your project." />
 
             {/* Hero */}
             <section className="relative pt-32 pb-20 bg-gradient-to-br from-primary-900 via-dark-900 to-dark-950">

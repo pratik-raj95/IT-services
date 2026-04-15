@@ -1,4 +1,4 @@
-# TechNova Solutions - IT Services & Training Company
+# Infrol ITIT Solutions  Solutions - IT Services & Training Company
 
 A complete production-ready MERN stack website for an IT Services and Training Company.
 

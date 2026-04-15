@@ -44,7 +44,7 @@ const Navbar = () => {
                         </div>
                         <span className={`text-xl font-bold font-heading transition-colors duration-300 ${scrolled ? 'text-dark-900' : 'text-white'
                             }`}>
-                            Tech<span className="gradient-text">Nova</span>
+                            Infrol IT<span className="gradient-text"> Solutions </span>
                         </span>
                     </Link>
 

@@ -63,7 +63,7 @@ const Footer = () => {
                                 <Code2 className="w-6 h-6 text-white" />
                             </div>
                             <span className="text-xl font-bold font-heading">
-                                Tech<span className="text-primary-400">Nova</span>
+                                Infrol IT<span className="text-primary-400">Solutions </span>
                             </span>
                         </Link>
                         <p className="text-dark-400 leading-relaxed mb-6">

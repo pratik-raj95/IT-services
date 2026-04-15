@@ -38,7 +38,7 @@ const Dashboard = () => {
                                 <Code2 className="w-6 h-6 text-white" />
                             </div>
                             <span className="text-xl font-bold text-white font-heading">
-                                Tech<span className="text-primary-400">Nova</span>
+                                Infrol<span className="text-primary-400">Solutions </span>
                             </span>
                         </Link>
                     </div>

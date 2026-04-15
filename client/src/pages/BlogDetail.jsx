@@ -23,7 +23,7 @@ const BlogDetail = () => {
       <h2>Looking Ahead</h2>
       <p>As we look to the future, the integration of AI, cloud services, and modern development practices will continue to drive innovation across all industries. Organizations that invest in these areas will be well-positioned for success.</p>
     `,
-        author: 'TechNova Team',
+        author: 'Infrol ITIT Solutions  Team',
         tags: ['Technology', 'Insights'],
         createdAt: new Date().toISOString(),
     };
